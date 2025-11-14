@@ -1,0 +1,431 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style-type: none;
+    outline: none;
+    text-decoration: none;
+}
+body{
+    background-color: #F8EDE3;
+    font-family: 'Roboto Mono', monospace;
+    font-weight:bold;
+    color: #545554;
+    
+}
+/*navbar-----------------------------------*/
+header{
+    
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 10px;
+  margin-left: 7px;
+  position: relative;
+    z-index: 1;
+  
+}
+.logo{
+    cursor: pointer;
+    border-radius: 5px 5px 5px 5px;
+}
+header a{
+    color:#545554;
+    text-decoration: none;
+    font-size: large;
+}
+.nav_links li{
+    display:inline-block;
+    padding:0px 20px;
+    color:#545554;
+    text-decoration: none;
+    font-size: large;
+}  
+.nav_links li a{
+    transition:all 0.3s ease 0s;
+    color:#545554;
+    text-decoration: none;
+    font-size: large;
+}
+.nav_links li a:hover{
+    color:rgb(180, 107, 119);
+}
+
+.icons a:hover{
+    color:rgb(180, 107, 119);
+}
+.login-btn button{
+    padding: 9px 25px;
+   background-color:#798777;
+   border: none;
+   border-radius: 50px;
+   cursor:pointer;
+   transition:all 0.3s ease 0s;
+   color:whitesmoke;
+   font-size: 17.5px;
+}
+.login-btn button:hover{
+    background-color:#464746;
+}
+nav .search{
+    height: 30px;
+    width: 170px;
+    background:#545554;
+    border-radius: 5px ;
+    border: none;  
+}
+nav .search input{
+    border:none;
+    border-radius: 5px 5px 5px 5px;
+    height:100%;
+    width:170px;
+    background-color: #798777;
+    outline: none;
+    padding:0px 10px;
+    color: #faf4ef;
+    font-size: medium;
+}
+::-webkit-input-placeholder{
+    color: #faf4ef;
+    font-size: small;
+}
+nav ul ul{
+    position: absolute;
+    top:60px;
+    display:none;
+}
+
+nav ul li:hover >ul{
+    display:block;
+    background-color: azure;
+    margin-top: 5px;
+    border-radius: 15px;
+    position: absolute;
+    width: 190px;
+    float: none;
+    margin-left: -20px;
+    
+}   
+nav ul ul li{
+    margin-left: 20px;
+    width:150px;
+    margin-top:15px;
+    text-align: left;
+    border-bottom: 1px dotted #798777;
+} 
+nav ul ul li:last-child{
+    border-bottom:none;
+}
+
+/*browse-shops-------------------------------------*/
+#title2::after{
+    margin-top: 40px;
+    content: '';
+    background: #798777;
+    width: 300px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+}
+.browseshops{
+    margin:80px 0px;
+    text-align: center;
+    font-size: large;
+    color: #545554;
+}
+
+#title1::after{
+    margin-top: 40px;
+    content: '';
+    background: #798777;
+    width: 220px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+}
+.browseshops a{
+    color:#545554;
+    text-decoration: none;
+    font-size: large;
+}
+.browseshops .row1{
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    row-gap: 30px;
+    
+}
+.column1 img{
+    width:350px;
+    height:200px;
+    transition: transform 0.5s;
+}
+.browseshops .column1 img:hover{
+    transform: translateY(-10px);
+}
+.browse-explore-btn button{
+    padding: 9px 25px;
+    background-color:#798777;
+    border: none;
+    border-radius: 50px;
+    cursor:pointer;
+    transition:all 0.3s ease 0s;
+    color:whitesmoke;
+    font-size: 17.5px;
+    
+}
+.browse-explore-btn button:hover{
+    background-color: #494949;
+}
+.dhakatopi{
+    opacity: 0.9;
+}
+
+/*------------------footer------------------*/
+footer{
+    background-color: #545554;
+    padding: 30px 30px;
+    color: #F8EDE3;
+    font-size: small;
+}
+.container4{
+    display: flex;
+    padding:7px;
+    padding-left:30px;
+    justify-content: space-between;
+}
+footer .copyright{
+    text-align: center;
+}
+.container4 .col-1 p{
+    width: 450px;
+}
+.container4 a {
+    color: #F8EDE3;
+    text-decoration: none;
+    font-size: 15px;
+}
+.container4 a:hover{
+    color:rgb(180, 107, 119);
+}
+.container4 .col-2{
+    padding-right: 50px;
+}
+
+footer input[type="email"]{
+    background-color: transparent;
+    color: var(--text);
+    border-color: var(--text);
+    border-style: solid;
+    line-height:7px;
+    padding:9px 10px;
+    width: 55%;
+    border-radius: 7px;
+    border-width: 1px;
+    margin-top: 8px;
+}
+footer input[type="submit"]{
+    background-color:#F8EDE3;
+    color: #545554;
+    border-style: solid;
+    padding: 9px 10px;
+    width:38%;
+    border-radius: 8px;
+    border-width: 1px;
+    margin-top: 8px;
+}
+footer input[type="submit"]:hover{
+    background-color: rgb(180, 138, 145);
+    color: #F8EDE3;
+}
+#social{
+    padding-top:5px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+#social i{
+    font-size: 20px;
+}
+#social i:hover{
+    color:rgb(180, 107, 119);
+}
+
+/* parallax------------------- */
+
+.parallax {
+  /* The image used */
+  background-image: url("images/vacancy.jpg");
+
+  /* Set a specific height */
+  min-height: 500px;
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.parallax-text{
+    padding: 10rem 9rem;
+    color: #faf4ef;
+    font-size: larger;
+
+}
+.vacancies-btn button{
+        padding: 9px 25px;
+        background-color:#494949;
+        border: none;
+        border-radius: 50px;
+        cursor:pointer;
+        transition:all 0.3s ease 0s;
+        color:#F8EDE3;
+        font-size: 17.5px;
+        margin-left: 25rem;
+        
+    }
+    .vacancies-btn button:hover{
+        background-color:#798777;
+    }
+
+/* featured products------------- */
+
+#titlef::after{
+    margin-top: 40px;
+    content: '';
+    background: #798777;
+    width: 300px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); 
+}
+.featured{
+    margin-top: 7rem;
+}
+.product-card {
+    background-color: var(--main-bg-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    background-color:#faf4ef;
+}
+
+.product-card-img {
+    height: 17rem;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card-img img {
+    height: 20rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card-img img:nth-child(2) {
+    display: none;
+}
+
+.product-card:hover .product-card-img img:nth-child(1) {
+    display: none;
+}
+
+.product-card:hover .product-card-img img:nth-child(2) {
+    display: block;
+}
+
+.product-card-info {
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.product-card-name {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.product-card-price {
+    font-size: 15px;
+}
+
+
+.product-btn {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover .product-btn {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    border: none;
+}
+
+.product-btn > * ~ * {
+    margin-left: 5px;
+}
+
+.btn-shop-now,
+.btn-cart-add {
+    border-radius: 5px ;
+    background-color: #565756;
+    border: none;
+    color: #F8EDE3;
+    font-size: 15px;
+    padding: 5px 10px;
+    line-height: 17px;
+}
+.btn-shop-now:hover,
+.btn-cart-add:hover{
+    background-color: #798777;
+}
+
+
+#color-switcher .btn{
+    width: 13px;
+    height: 13px;
+    display: inline-block;
+    border: 1px solid grey;
+    border-radius: 20px;
+}
+#red{
+        background-color: rgb(170, 53, 53);
+}
+#rose{
+    background-color: lightcoral;
+}
+#white{
+    background-color: whitesmoke;
+}
+#whiterose{
+    background-color: lightpink;
+}
+#black{
+    background-color: black;
+}
+#pink{
+    background-color: lightpink;
+}
+

@@ -1,0 +1,7 @@
+Django==5.0.1
+asgiref==3.7.2
+sqlparse==0.4.4
+tzdata==2023.4
+django-debug-toolbar==4.2.0
+Pillow==10.2.0
+mysqlclient==2.2.1
